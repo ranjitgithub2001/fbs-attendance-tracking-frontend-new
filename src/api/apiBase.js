@@ -1,5 +1,9 @@
-export const API_BASE =
-  import.meta.env.VITE_API_URL || "http://localhost:8080/api";
+import { resolveApiBaseUrl } from "../config/urlValidation";
+
+export const API_BASE = resolveApiBaseUrl(
+  import.meta.env.VITE_API_URL,
+  import.meta.env.MODE,
+);
 
 export function isUnauthenticatedApiCall(url = "") {
   const path = String(url);
