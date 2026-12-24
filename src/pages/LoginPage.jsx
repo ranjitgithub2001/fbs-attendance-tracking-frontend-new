@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import axiosInstance from "../api/axiosInstance";
-import { useAuth } from "../context/AuthContext";
+import { useAuth } from "../context/useAuth";
 import fbsLogo from "../assets/fbs-logo.png";
 
 export default function LoginPage() {

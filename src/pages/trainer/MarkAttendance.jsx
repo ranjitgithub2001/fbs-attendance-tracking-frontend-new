@@ -2,7 +2,7 @@ import { useEffect, useState, useCallback,useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import axiosInstance from "../../api/axiosInstance";
 import DashboardLayout from "../../components/DashboardLayout";
-import { useAuth } from "../../context/AuthContext";
+import { useAuth } from "../../context/useAuth";
 
 
 // ── Icons ─────────────────────────────────────────────────────────────────────

@@ -7,7 +7,7 @@ import {
   getUnifiedLoginOrigin,
   isHandoffCodeMessage,
 } from "../auth/handoffProtocol";
-import { useAuth } from "../context/AuthContext";
+import { useAuth } from "../context/useAuth";
 
 function redirectPathForRole(role) {
   if (role === "ADMIN") return "/admin/dashboard";
