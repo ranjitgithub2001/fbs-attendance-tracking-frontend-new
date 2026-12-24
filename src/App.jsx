@@ -1,10 +1,11 @@
 import { Routes, Route, Navigate } from "react-router-dom";
-import { useAuth } from "./context/AuthContext";
+import { useAuth } from "./context/useAuth";
 
 // Auth pages
 import LoginPage from "./pages/LoginPage";
 import RegisterRequest from "./pages/RegisterRequest";
 import ForgotPassword from "./pages/ForgotPassword";
+import CasHandoffPage from "./pages/CasHandoffPage";
 
 // Route guards
 import PublicRoute from "./components/PublicRoute";
@@ -61,6 +62,7 @@ function App() {
           </PublicRoute>
         }
       />
+      <Route path="/cas-handoff" element={<CasHandoffPage />} />
       {/* ── Admin routes ── */}
       <Route
         path="/admin/dashboard"

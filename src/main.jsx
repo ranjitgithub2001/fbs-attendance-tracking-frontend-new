@@ -4,6 +4,11 @@ import { BrowserRouter } from "react-router-dom";
 import "./index.css";
 import App from "./App.jsx";
 import { AuthProvider } from "./context/AuthContext";
+import { assertAttendanceProductionEnv } from "./config/urlValidation";
+
+if (import.meta.env.PROD) {
+  assertAttendanceProductionEnv(import.meta.env);
+}
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
